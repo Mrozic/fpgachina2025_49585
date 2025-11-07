@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri Nov  7 09:53:41 2025
+# Process ID: 18804
+# Current directory: D:/FPGA/Mine/color_track/prj
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7336 D:\FPGA\Mine\color_track\prj\digital_recognition.xpr
+# Log file: D:/FPGA/Mine/color_track/prj/vivado.log
+# Journal file: D:/FPGA/Mine/color_track/prj\vivado.jou
+# Running On: DESKTOP-3CJIAJA, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 6, Host memory: 16977 MB
+#-----------------------------------------------------------
+start_gui
+open_project D:/FPGA/Mine/color_track/prj/digital_recognition.xpr
+update_compile_order -fileset sources_1
+reset_run synth_1
+launch_runs synth_1 -jobs 12
+wait_on_run synth_1
+launch_runs impl_1 -jobs 12
+wait_on_run impl_1
+launch_runs impl_1 -to_step write_bitstream -jobs 12
+wait_on_run impl_1

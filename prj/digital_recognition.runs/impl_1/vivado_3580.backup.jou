@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Fri Nov  7 09:58:20 2025
+# Process ID: 3580
+# Current directory: D:/FPGA/Mine/color_track/prj/digital_recognition.runs/impl_1
+# Command line: vivado.exe -log top_digital_recognition.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source top_digital_recognition.tcl -notrace
+# Log file: D:/FPGA/Mine/color_track/prj/digital_recognition.runs/impl_1/top_digital_recognition.vdi
+# Journal file: D:/FPGA/Mine/color_track/prj/digital_recognition.runs/impl_1\vivado.jou
+# Running On: DESKTOP-3CJIAJA, OS: Windows, CPU Frequency: 2496 MHz, CPU Physical cores: 6, Host memory: 16977 MB
+#-----------------------------------------------------------
+source top_digital_recognition.tcl -notrace
